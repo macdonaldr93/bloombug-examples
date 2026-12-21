@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for helping improve the bloombug examples. This repo holds runnable examples for the `@bloombug` libraries ([liquidlite](https://github.com/macdonaldr93/liquidlite), [money](https://github.com/macdonaldr93/bloombug-money) and [react-money](https://github.com/macdonaldr93/bloombug-react-money)). Bugs in a library itself belong in that library's repo; this repo is for the examples.
+Thanks for helping improve the bloombug examples. This repo holds runnable examples for the `@bloombug` libraries ([liquidlite](https://github.com/rymacs/liquidlite), [money](https://github.com/rymacs/bloombug-money) and [react-money](https://github.com/rymacs/bloombug-react-money)). Bugs in a library itself belong in that library's repo; this repo is for the examples.
 
 ## Guidelines
 
@@ -15,7 +15,7 @@ Thanks for helping improve the bloombug examples. This repo holds runnable examp
 You need Node 22.13 or later and npm.
 
 ```sh
-git clone https://github.com/macdonaldr93/bloombug-examples.git
+git clone https://github.com/rymacs/bloombug-examples.git
 cd bloombug-examples/storefront
 npm install
 npm run dev
@@ -66,4 +66,4 @@ By contributing, you agree that your contributions are licensed under the [MIT L
 
 ## Reporting security issues
 
-Please don't open a public issue for a security problem. Use [private vulnerability reporting](https://github.com/macdonaldr93/bloombug-examples/security/advisories/new) instead. For a problem in a library, report it on that library's repo.
+Please don't open a public issue for a security problem. Use [private vulnerability reporting](https://github.com/rymacs/bloombug-examples/security/advisories/new) instead. For a problem in a library, report it on that library's repo.

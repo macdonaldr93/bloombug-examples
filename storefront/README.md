@@ -2,9 +2,9 @@
 
 A small Vite + React app, part of [bloombug-examples](../README.md), showing three libraries on a Shopify-style product page with a cart, driven by fixtures:
 
-- `@bloombug/liquidlite`: [npm](https://www.npmjs.com/package/@bloombug/liquidlite), [GitHub](https://github.com/macdonaldr93/liquidlite)
-- `@bloombug/react-money`: [npm](https://www.npmjs.com/package/@bloombug/react-money), [GitHub](https://github.com/macdonaldr93/bloombug-react-money)
-- `@bloombug/money`, react-money's peer: [npm](https://www.npmjs.com/package/@bloombug/money), [GitHub](https://github.com/macdonaldr93/bloombug-money)
+- `@bloombug/liquidlite`: [npm](https://www.npmjs.com/package/@bloombug/liquidlite), [GitHub](https://github.com/rymacs/liquidlite)
+- `@bloombug/react-money`: [npm](https://www.npmjs.com/package/@bloombug/react-money), [GitHub](https://github.com/rymacs/bloombug-react-money)
+- `@bloombug/money`, react-money's peer: [npm](https://www.npmjs.com/package/@bloombug/money), [GitHub](https://github.com/rymacs/bloombug-money)
 
 Needs Node >=22.13. `.npmrc` only installs releases at least 7 days old, except `@bloombug/*` packages.
 
