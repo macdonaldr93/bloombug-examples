@@ -1,0 +1,30 @@
+{%- comment -%}
+  Prices are integer minor units, as in Shopify themes. A nil
+  compare_at_price compares false, so no sale markup renders.
+{%- endcomment -%}
+<section class="product">
+  <p class="product__vendor">{{ product.vendor }}</p>
+  <h1 class="product__title">{{ product.title }}</h1>
+
+  <p class="product__price">
+    {%- if product.price_varies %}From {% endif -%}
+    <span>{{ product.price | money }}</span>
+    <small class="muted">{{ product.price | money_with_currency }}</small>
+    {%- if product.compare_at_price > product.price %}
+      <s>{{ product.compare_at_price | money }}</s>
+      <span class="badge">Save {{ product.compare_at_price | minus: product.price | money }}</span>
+    {%- endif %}
+  </p>
+
+  <div class="product__description">{{ product.description }}</div>
+
+  {%- unless product.available %}
+    <p class="product__notice">Sold out</p>
+  {%- endunless %}
+
+  <ul class="product__tags">
+    {%- for tag in product.tags %}
+      <li>#{{ tag }}</li>
+    {%- endfor %}
+  </ul>
+</section>

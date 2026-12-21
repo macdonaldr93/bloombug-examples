@@ -1,0 +1,30 @@
+version: 2
+updates:
+  - package-ecosystem: npm
+    # One entry per example folder.
+    directories: ['/storefront']
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 7
+      # Our own packages, from the same maintainer: used right away.
+      exclude: ['@bloombug/*']
+    ignore:
+      - dependency-name: '@types/node'
+        update-types: [version-update:semver-major]
+    groups:
+      # money and react-money must move together to keep one copy of money.
+      bloombug:
+        patterns: ['@bloombug/*']
+      minor-and-patch:
+        update-types: [minor, patch]
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 7
+    groups:
+      minor-and-patch:
+        update-types: [minor, patch]

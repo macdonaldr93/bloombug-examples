@@ -1,0 +1,31 @@
+{
+  "id": 8001,
+  "handle": "waxed-canvas-garden-apron",
+  "title": "Waxed Canvas Garden Apron",
+  "vendor": "Bloombug & Co.",
+  "body_html": "<p>A heavy waxed-canvas apron with <strong>five tool pockets</strong> and leather cross-back straps.</p><ul><li>Water resistant</li><li>Adjustable fit</li><li>Made in small batches</li></ul>",
+  "tags": ["garden", "handmade", "canvas"],
+  "variants": [
+    {
+      "id": 41001,
+      "title": "Sage",
+      "available": true,
+      "price": { "USD": 4800, "CAD": 6500, "EUR": 4400, "JPY": 7200 },
+      "compare_at_price": { "USD": 6000, "CAD": 8100, "EUR": 5500, "JPY": 9000 }
+    },
+    {
+      "id": 41002,
+      "title": "Clay",
+      "available": true,
+      "price": { "USD": 5200, "CAD": 7000, "EUR": 4800, "JPY": 7800 },
+      "compare_at_price": null
+    },
+    {
+      "id": 41003,
+      "title": "Charcoal",
+      "available": false,
+      "price": { "USD": 5200, "CAD": 7000, "EUR": 4800, "JPY": 7800 },
+      "compare_at_price": null
+    }
+  ]
+}
