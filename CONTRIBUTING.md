@@ -2,7 +2,7 @@
 
 Thanks for helping improve the bloombug examples. This repo holds runnable examples for the `@bloombug` libraries ([liquidlite](https://github.com/macdonaldr93/liquidlite), [money](https://github.com/macdonaldr93/bloombug-money) and [react-money](https://github.com/macdonaldr93/bloombug-react-money)). Bugs in a library itself belong in that library's repo; this repo is for the examples.
 
-## Ground rules
+## Guidelines
 
 - **Install from npm, exactly as users do.** Examples depend on published `@bloombug` releases, never on `file:`, `link:` or workspace paths, so they show what users actually get.
 - **Each example stands alone.** An example folder has its own `package.json`, `package-lock.json` and `.npmrc`, and works when copied out of the repo on its own. There is no root package or workspace.
