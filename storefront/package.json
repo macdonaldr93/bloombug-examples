@@ -17,9 +17,9 @@
     "format:check": "prettier --check ."
   },
   "dependencies": {
-    "@bloombug/liquidlite": "2.0.1",
-    "@bloombug/money": "5.1.0",
-    "@bloombug/react-money": "5.0.0",
+    "@bloombug/liquidlite": "2.0.2",
+    "@bloombug/money": "5.1.1",
+    "@bloombug/react-money": "5.0.1",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
