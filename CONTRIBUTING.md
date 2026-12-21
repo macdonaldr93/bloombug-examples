@@ -60,6 +60,10 @@ npm run build
    - `.github/dependabot.yml`: add the folder to the npm entry's `directories`.
 10. **Open a pull request.** After it merges, a maintainer adds the new `<example> on Node 22`, `24` and `26` checks to the `main` ruleset, so they become required.
 
+## License
+
+By contributing, you agree that your contributions are licensed under the [MIT License](LICENSE).
+
 ## Reporting security issues
 
 Please don't open a public issue for a security problem. Use [private vulnerability reporting](https://github.com/macdonaldr93/bloombug-examples/security/advisories/new) instead. For a problem in a library, report it on that library's repo.
